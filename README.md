@@ -26,15 +26,20 @@ Maintained by [@Just4Stan](https://github.com/Just4Stan).
 | Firmware | AM32 |
 | ESC protocol | DShot, bidirectional |
 | Telemetry | Extended DShot |
-| Input | 2-8S LiPo (6.0-33.6 V) |
+| Battery marking | 2–8S LiPo (see 2S limit below) |
 | BEC | None |
 | MCU | One per motor |
 | MOSFETs | 6 per motor |
-| Current sense | On-board, 330 A |
-| FC connector | JST-SH 8-pin |
+| Current sense | 10 mV/A nominal, all four channels combined |
+| FC connector | JST-SH 8-pin, [pinout](AGENTS.md#connectors-and-io) |
 | Mounting | 30.5 x 30.5 mm, 4.0 mm holes |
 | Dimensions | 41.6 x 42.5 mm |
-| PCB | 6-layer, 1.6 mm, 2 oz copper |
+| PCB | 6 layers, 1.6 mm nominal, 2 oz outer and 1 oz inner copper |
+
+**2S limit.** The [NSG2065Q gate drivers](https://github.com/OpenDrone-hw/KiCad-Library/blob/a0173b7d0da858393d75821ce3bcb744eac48778/datasheet/NSG2065Q.pdf#page=5)
+specify 8–20 V at VCC. The [step-down regulator](https://github.com/OpenDrone-hw/KiCad-Library/blob/a0173b7d0da858393d75821ce3bcb744eac48778/datasheet/LMR54406.pdf)
+cannot supply 8 V from a 6 V battery. The 2S marking therefore does not cover
+the full discharge range.
 
 Technical write-up, part list and layout constraints: [AGENTS.md](AGENTS.md).
 
