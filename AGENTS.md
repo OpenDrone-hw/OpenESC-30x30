@@ -18,7 +18,7 @@ V/V sits across two 0.2 mOhm 2512 shunts in parallel, 0.1 mOhm total, in the
 ## Power
 
 ```
-Battery + (/CSA+) ─► 0.1mOhm shunt ─► +BATT
+Battery + (/CSA+, marked 2-8S) ─► 0.1mOhm shunt ─► +BATT
 +BATT ─┬─► MOSFET drains, motor phases
        └─► LMR54406DBVR buck ─► +10V ─┬─► 4x gate driver
                                       └─► TLV76733DRVR ─► +3V3 ─► 4x MCU, INA186
@@ -90,6 +90,7 @@ flight controller.
 | Design rules | `hardware/4in1.kicad_dru` |
 | Board setup | 6 layers, 0.09 mm clearance and track, 0.16mm on outer layers (2 oz), via 0.35 on 0.20 drill |
 
+Keep the project name `4in1` for the fab archives, release assets and website board art.
 Use `hardware/4in1.kicad_pcb` for the standalone board. The older
 `hardware/4in1-panel.kicad_pcb` combines two board sizes. Its 30x30 section
 has 50 bulk capacitors, compared with 52 on the standalone board.
@@ -119,7 +120,7 @@ The [Board rules](#board-rules) at the end of this file apply, a CI-checked copy
 | Rev3.3 | 2026-08-25 | Export `OpenESC-30x30-rev3.3`. Silkscreen rebranded OpenDrone -> incutec for export restriction reasons on flagging anything containing 'Drone'. |
 | Rev3.2 | 2026-08-22 | Export `OpenESC-30x30-rev3.2`. Matched input network at the current-sense amplifier (R89/R90 1k, C40/C41 100n 50V, C42 1u) against the high-side common-mode feedthrough. |
 | Rev3.1 | 2026-08-14 | Export `30x30-Rev3.1` |
-| Rev3 | 2026-08-11 | Removed input clamp diodes D1-D3. |
+| Rev3 | 2026-08-11 | Removed input TVS diodes D1-D3 (SMBJ24A). Their 24 V standoff was below the 33.6 V of a full 8S pack. The 40 V MOSFET limit left little room for clamping. |
 | Rev1 | 2026-06-05 | Validated build. |
 | V0.4 | 2026-05-29 | Combined export `V0.4-20x20-30x30`. |
 | V0.3 | 2026-05-06 | Export `V0.3`; combined `V0.3-20x20-30x30` on 2026-05-12. |

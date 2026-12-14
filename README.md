@@ -22,15 +22,17 @@ Maintained by [@Just4Stan](https://github.com/Just4Stan).
 
 | | |
 |---|---|
+| Continuous | 60 A / channel (unverified design target) |
 | Firmware | AM32 |
 | ESC protocol | DShot, bidirectional |
 | Telemetry | Extended DShot |
-| Battery marking | 2–8S LiPo (see 2S limit below) |
+| Input | Marked 2-8S LiPo, 33.6 V max. Full 2S range unverified. |
+| Bulk capacitor | Required: solder the included 470 µF 50 V low-ESR capacitor across the battery pads, with short leads |
 | BEC | None |
 | MCU | One per motor |
 | MOSFETs | 6 per motor |
 | Current sense | 10 mV/A nominal, all four channels combined |
-| FC connector | JST-SH 8-pin, [pinout](AGENTS.md#connectors-and-io) |
+| FC connector | JST-SH 8-pin |
 | Mounting | 30.5 x 30.5 mm, 4.0 mm holes |
 | Dimensions | 41.6 x 42.5 mm |
 | PCB | 6 layers, 1.6 mm nominal, 2 oz outer and 1 oz inner copper |
@@ -40,7 +42,23 @@ recommends 8–20 V at VCC. The [step-down regulator](https://github.com/OpenDro
 cannot supply 8 V from a 6 V battery. Operation across the full 2S discharge
 range is unverified.
 
-Technical write-up, part list and layout constraints: [AGENTS.md](AGENTS.md).
+[FC connector pinout](AGENTS.md#connectors-and-io) and [board design notes](AGENTS.md).
+
+## Firmware and first power-up
+
+| | |
+|---|---|
+| Firmware | [AM32](https://github.com/am32-firmware/AM32/releases), upstream release |
+| Target | `OPENESC_30_F421` |
+| Minimum version | 2.22, the first AM32 release with this target |
+| Bootloader | F421 PB4 V19 ([AM32-bootloader](https://github.com/am32-firmware/AM32-bootloader/releases)) |
+| Settings | [am32.ca](https://am32.ca) |
+
+Boards ship flashed. Before the first flight:
+
+1. Solder the included low-ESR capacitor across the battery pads.
+2. Power up the first time through a smoke stopper or a current-limited supply. With no throttle signal the ESC beeps every few seconds and draws almost nothing. If it draws more than about 0.5 A at idle, unplug at once.
+3. Props off: check each motor's direction in Betaflight or am32.ca before fitting props.
 
 ## In the line
 
