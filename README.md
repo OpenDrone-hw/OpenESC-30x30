@@ -27,6 +27,7 @@ Maintained by [@Just4Stan](https://github.com/Just4Stan).
 | ESC protocol | DShot, bidirectional |
 | Telemetry | Extended DShot |
 | Input | 2-8S LiPo (6.0-33.6 V) |
+| Bulk capacitor | Required: solder the included 470 µF 50 V low-ESR capacitor across the battery pads, with short leads |
 | BEC | None |
 | MCU | One per motor |
 | MOSFETs | 6 per motor |
