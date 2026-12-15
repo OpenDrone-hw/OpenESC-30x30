@@ -64,9 +64,9 @@ over bidirectional extended DShot instead.
 
 ## Layout rules
 
-Bulk decoupling on +BATT and GND exists on the PCB without matching schematic
-symbols. That is a deliberate board-only bank. Do not run update-from-schematic
-without checking what it would delete.
+The bulk ceramic bank on +BATT and GND (52 x C380366, a placed array) is in the
+root schematic: C2, C3, C6 and C200-C248, each footprint linked to its symbol.
+The array was placed by hand in the PCB editor: never re-place or re-annotate it.
 
 ## Firmware
 
