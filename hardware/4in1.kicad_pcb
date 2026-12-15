@@ -191,7 +191,7 @@
 		(at 79.52 48.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C82"
+		(property "Reference" "C227"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -261,7 +261,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c978ec2b-3c20-4591-8bd7-8fa8b1ee2b53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a50d7f0-6b25-47fb-8425-1ecd36276e54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac24278c-eb03-480d-b643-dd785462e583")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a767055-5b27-4da5-8741-e5d1f5af0193")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12a1d01b-8e2c-49ac-b89d-516732f5fa91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "345d2537-efb3-464a-a9d0-e6ab72d2eb53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/e3f244ca-4315-477e-95de-0b56c0ec935b")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -356,7 +423,7 @@
 		(at 81.42 40.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C27"
+		(property "Reference" "C213"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -426,7 +493,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31cd0a9f-5e84-4a33-901f-2a9f284526de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "062e37ae-085a-4406-ab3d-bbcc10b519ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0c6017c-2ce5-476c-8b23-6558d211a9ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "faaeaca5-b50d-4a6f-8253-3347d0e4cb97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f8c384a-0109-4463-b927-24eae6c7f20f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "871fbea5-ed6f-4a83-9557-2a8c41ef917d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/65d6eae4-ef13-4b9d-b402-f2f26a78a531")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -521,7 +655,7 @@
 		(at 69.79 48.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C82"
+		(property "Reference" "C225"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -591,7 +725,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0ec0106-75b6-4bd7-a0f6-879b186b5f4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adaf013b-1625-4cd2-b10b-181522aa3d8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0ffa37a-f7e2-4a81-8815-fe0d1c756fb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac519194-5a8f-4caa-bdd5-4b61855bee19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8546b16b-49ee-4a0d-9b0c-2527d2fd3b66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20a3afa3-13d7-4d5e-8f99-335c8a2ab7c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/da9053e4-7079-4b74-b323-b166755c7e3f")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -936,7 +1137,7 @@
 		(at 71.69 44.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C43"
+		(property "Reference" "C218"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1006,7 +1207,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1122dd6c-6822-4c89-90cd-5ede74085e30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4a70aef-74ac-47e9-8c89-9f2e9c485aa9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bc1b5c9-79f7-40ce-997a-d1a49646742e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0d7924c-efdc-4538-8a58-f9263885b782")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab8a3001-0156-4a5a-ba6d-d12eb04758c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d599428-9d8f-42ba-bc37-30bcea79594a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/6fc598de-a435-4fda-b099-221ee80d15df")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -1101,7 +1369,7 @@
 		(at 79.52 36.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C14"
+		(property "Reference" "C204"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1171,7 +1439,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc1a4310-5e94-4ef3-b45f-83ac4168a169")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2fac4ea-85c7-4331-bfc0-c24590c87a87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5cfc5b3-de5f-4f60-b845-2d2123249735")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfc2417d-c2e3-4fe7-8205-5c1642da3a28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6460abcb-ee55-4595-9708-8dab894bb5af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e89c453-c3d8-4135-bcb2-4fb45cf30c10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/94298e98-7d73-4300-8588-c72298ff453c")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -1660,6 +1995,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1948,7 +2284,7 @@
 		(at 83.3 52.925 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C85"
+		(property "Reference" "C237"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2018,7 +2354,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6e03aaa-b25d-4803-ab1f-1472e6ebec64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89b1a8b3-65d0-4607-b2fb-ad2acf468ad3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ffa03d3-90d6-4846-b922-39f1690f3321")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd5bc8f3-e94f-4128-88c3-7044666a6ae8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5e32401-8702-4550-b517-2463b58afa60")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3dbab87-a647-4094-8762-532593e2ef15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/dec5c9c9-072d-411f-8ba6-0b4d29539422")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -2113,7 +2516,7 @@
 		(at 67.875 40.925 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C18"
+		(property "Reference" "C209"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2183,7 +2586,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b80bbfc-89d4-4f07-b1c2-88ad78c11ef3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65df52c7-be4f-487d-84c8-da9cd891efa2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47a3e3ae-32d2-4fe2-8296-a9d102a3ba02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "963a7cf4-c8cc-4be6-a03c-fec699a63aa8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "972efcf1-1824-4edf-bac9-68b87e1684d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c64ee473-f083-4460-871d-9dd9622d0464")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/d2569a82-4fe7-4035-9481-2222e5e262a2")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -2422,6 +2892,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2710,7 +3181,7 @@
 		(at 71.69 56.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C108"
+		(property "Reference" "C242"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2780,7 +3251,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "148a8925-7389-41d2-bc04-f7eb394a6fb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1f5c580-44d2-4d50-a70a-0aa845c065ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4bc0c82-c511-421a-95ac-8c13b0fef34d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc63fbd5-50c1-4db7-9f70-2ef50b594dd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba580b06-ad84-42ec-a106-f25a76e764a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4aa8d4d2-cabc-43f7-aed9-470bcc025622")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/bb9f970a-b6cc-4e01-9471-f2030a2613bd")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -2875,7 +3413,7 @@
 		(at 69.79 56.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C107"
+		(property "Reference" "C241"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2945,7 +3483,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "578c422c-d4c1-487f-a11d-fc5a02fe983b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d267ce7-f8e3-4328-b063-26e52b098011")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9594bc87-2826-428d-ac5f-7ce87f0e8f85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d21b6a5f-9e1b-4435-9b8a-716a17310320")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59e14203-7cd9-4c90-a58a-b6f21a71f009")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e2ccc65-123b-4398-882a-3bcb11955dc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/c7c880a9-f949-488a-b997-e4f23d156a0c")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -3040,7 +3645,7 @@
 		(at 67.875 52.9 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C96"
+		(property "Reference" "C232"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3110,7 +3715,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a79f2a90-c175-43ec-866e-ba2aff14b21f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "371134c4-e830-4c9c-abb1-d8efa15cfb9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1638ef27-7d13-4c72-bf2b-1c96f32865f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3988594f-d3f6-4147-95b6-d77f3f41d6a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8790fba-312b-47cd-a205-a5c62d1963d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f056aea-c1a5-4239-b43f-9dfa591deda5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/2a87a87f-d2ef-4d7b-9563-a975a0c47f5a")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -3349,6 +4021,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3781,6 +4454,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4069,7 +4743,7 @@
 		(at 81.42 52.905 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C84"
+		(property "Reference" "C236"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4139,7 +4813,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4f36214-f693-4356-9b7e-cd592117f235")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f74e7ae2-38ae-4b95-a2d2-6a8c409b26f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3de47821-711b-4143-ae18-4a9dee092935")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0eab0511-d730-4dcd-a476-2a8b73784844")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78650cc5-3a8a-46cc-a1e2-4cc98285e47a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d394832-5252-4468-aff9-746b8e050e5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/5bdcd89c-39e4-42db-be74-4dab93f290be")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -4378,6 +5119,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4810,6 +5552,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5098,7 +5841,7 @@
 		(at 81.42 44.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C43"
+		(property "Reference" "C220"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5168,7 +5911,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dda128d3-fb2c-42b7-8bc9-2f90423dc7f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "405bbc06-9462-4225-852c-6d8810afea7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b226be6e-062a-423a-b27a-846cddee00d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11b5f54b-50e3-4acd-827b-090f5acb947d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8e2df80-48ad-48a7-afb0-aca8fbc4c11b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "915e4287-05a5-4bce-b41f-623f0571d0a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/dd1f607e-56b2-4f32-abba-63a858e6e671")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -7844,7 +8654,7 @@
 		(at 85.2 56.95 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C108"
+		(property "Reference" "C246"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7914,7 +8724,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de436ca0-a326-4047-a7b7-7fcd2aa9be73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99e69979-9076-45d0-bca3-c960f345882e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8383eb95-e956-4d90-ab18-214aaa6bd12d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ad773db-e07e-4d52-be4c-d4b24fae891b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96aace57-636b-474c-aaa4-0a5f3b66b7c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfcaa65c-4dea-4681-86f0-ca8a9ded13ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/facb6725-02e1-4b15-a620-31c6391488f1")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8009,7 +8886,7 @@
 		(at 81.42 36.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C13"
+		(property "Reference" "C205"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8079,7 +8956,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a9d61d5-eafe-4198-aea9-108e3604a674")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a7630bd-31ce-45b3-a972-64446697c0df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99c24a26-ab9a-4652-918e-8de4c78e997c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68bdfe2b-968d-40ac-a6d1-1be9b3f7e92e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3915939c-d5e9-419f-9b03-204999e47fa3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9e72aeb-68a8-4dde-b5cb-1121a5a22282")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/de9bab23-438c-4de6-a058-81d5d08f5ddf")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8174,7 +9118,7 @@
 		(at 65.975 40.925 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C17"
+		(property "Reference" "C208"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8244,7 +9188,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99efa635-e712-4c8a-9bc4-4cd16eeb2c14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f725f98a-4add-46c1-8f1f-c0df15d4c859")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0524b57-8350-43bd-ae11-5985b1e75611")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e08327ac-1f8b-42a6-b2b7-03d1006f0351")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "118aab08-5fbb-4759-92ea-3a9beaf8f58d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f0032e8-4a61-4a45-baec-6bc301338a2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/f6673fc7-7f39-42f9-9884-b3670ad36ec2")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8339,7 +9350,7 @@
 		(at 67.875 56.925 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C99"
+		(property "Reference" "C240"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8409,7 +9420,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e756acf3-eb17-414b-a3f5-db627d935639")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1db86dcf-7fc3-4e4f-89d7-68e277eb73a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daa38dd0-e342-457b-bf62-a83905598f8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e06224d0-ca4d-4c5d-8103-2a3fe005f5b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b21e47cb-bf9c-436e-9830-0aaefa669e9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19e2bd55-1c4f-4f89-8d11-5ae8a3a4ebed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/61814651-38d3-47f5-bfd4-945a4f50df02")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8504,7 +9582,7 @@
 		(at 67.875 44.925 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C30"
+		(property "Reference" "C216"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8574,7 +9652,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51cc47e0-1c59-438c-afea-c62634a78804")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd303c20-f21c-4dfc-aa49-46fcfaac211b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8951204f-12c7-4aa8-a1ea-d4b6f7173071")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03dcf94e-5b16-4713-8329-3250df657427")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21b17e46-508f-48a6-af39-fb84430379df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "141fcf84-0b82-4b02-8b5d-e0df55585549")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/79f9a38a-d93e-4ecd-9aa6-bfe39dfa6e9d")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8669,7 +9814,7 @@
 		(at 67.875 48.925 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C70"
+		(property "Reference" "C224"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8739,7 +9884,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "345c8f8c-b798-4a21-ae44-7216bd6d2a39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c13c5ddf-48de-4520-9448-bdcff4e7b261")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f212a04-41d1-4615-a06c-934f6a153881")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "319c2aaf-0bc3-49b0-8449-ced35b43e508")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1670c82-2aae-41f5-a7bc-89a9818476f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f1fa73c-ef59-459a-b104-939e7db2be17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/290596e0-933c-481f-ac9f-87bdbcd08ff0")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8834,7 +10046,7 @@
 		(at 71.69 52.905 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C84"
+		(property "Reference" "C234"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8904,7 +10116,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8d38ef7-4b0f-40eb-a60a-d8169c8a68f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a643ac5-d970-4968-93e4-f3177d2e4d41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc6b109e-2bb0-4bdd-85a4-946c7cfb073d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e63b8cf6-0287-4dbd-904b-db2ad877a2f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac445669-fb5a-4a5c-803e-987c51f46083")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99261d11-3b15-4641-aa75-7024acc47b4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/4729ca2a-4ea6-4945-b73e-8c102dacd55f")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -8999,7 +10278,7 @@
 		(at 79.52 56.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C107"
+		(property "Reference" "C243"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9069,7 +10348,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3106ccd9-ea46-4b35-b1c0-bf3093f4515a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1c3772d-2fc6-4d82-aab3-b07db4fdee51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86115699-6d4d-4475-9dcd-875e8226089f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "685e8b5f-6eae-4f9c-90cd-3269ec7d4f6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0b6bb46-082f-4d45-875a-73c8b86763ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce1bea88-733a-4af7-b565-7864fcdca93e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/137a9a5e-a111-49b2-ab6e-0917bd5ee75a")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -9308,6 +10654,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9596,7 +10943,7 @@
 		(at 65.975 36.925 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C9"
+		(property "Reference" "C200"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9666,7 +11013,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50ba972b-7fdc-4d1f-9384-75fb96878209")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ea99815-f7ed-4de7-9685-17fd9a40f6ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0201305-8975-42fb-ae75-17084583a1b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f356470-73bd-4696-913f-2e838eda4eb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a867ec0-15b3-4bd0-8188-a54e91c9a1ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b2f75c1-6516-44ce-b2af-400898fe771e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/625b6964-4953-4e6b-b7ec-8d3869d5efea")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -9761,7 +11175,7 @@
 		(at 83.3 44.95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C44"
+		(property "Reference" "C221"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9831,7 +11245,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6c36247-1f33-4680-9e64-14299a06cc92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11e59bc7-6656-4043-940c-0958d63d3868")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcc7e4dc-33d2-40b6-afe2-dac3e397fcb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1406f773-87ac-4c29-b2c9-e67a23634ba4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ba70a53-bf99-44f4-ba11-546526a291fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae4b2e9e-34e4-4a7b-a1f2-f3d8e98c2241")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/fc56975e-65b8-4d52-b2c7-7035249c5605")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -9926,7 +11407,7 @@
 		(at 83.3 40.95 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C26"
+		(property "Reference" "C214"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9996,7 +11477,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d48b26e2-5118-4a08-86c2-d13658474914")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b102b133-101e-4439-82c3-3c74149c9a35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91b5af83-ec31-429f-8219-05aa97f2f73c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bc2b084-de4d-4798-b18e-b8597c89b03a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "865f9bfc-63fc-4a79-a7b4-28628eb8e899")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0c31aa2-0aa1-4f69-b6bc-0c117cd811d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/94e6453e-b320-4956-8280-f286a3dc7b40")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -10485,6 +12033,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10773,7 +12322,7 @@
 		(at 81.42 56.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C108"
+		(property "Reference" "C244"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10843,7 +12392,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce4c5c44-ce08-4f95-944d-55f841f0abe1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "824aaad5-762b-4099-a7c5-2d4069a5b2ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8271422b-2445-4671-9b65-9483a84e922c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7c13d64-4c58-48d8-af9b-50afb547bbc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a2c1aee-e91a-4875-b218-5462b7450e56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b4e1254-b2e7-4a83-9710-07b51329d900")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/f6a76e4e-5c3b-42e5-a23c-b6370cc16510")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -10938,7 +12554,7 @@
 		(at 71.69 48.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C83"
+		(property "Reference" "C226"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11008,7 +12624,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0866b594-1223-4cdc-8d8e-f72160340f7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b8a716c-9bff-4e3a-be28-c33326136806")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adf6a983-82b6-43ff-9b5e-913e92ac1c66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd9f3b82-d07c-42ca-9b36-52f57083b103")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c9c8b1a-3576-4a0b-8e51-f7554fef1f3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "939abc21-f101-4e01-a0d1-558b94832e27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/278783c4-84fd-455c-b637-5819f6cc5183")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -11103,7 +12786,7 @@
 		(at 85.2 36.95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C13"
+		(property "Reference" "C207"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11173,7 +12856,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47a7f9eb-4099-4cdd-b4d4-c95391cbd996")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5109a0d-8b3a-4920-933b-60bce53809e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "547ceb1f-b91d-4837-a659-bd95aec5adde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fec2bca6-e110-43bb-9070-ef5eb7a647e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a011e2dc-85f0-4dff-b708-8333b1fb4ce1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59a1e753-7d2c-44b8-af4e-444bbcb3e3f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/4cc0e9bf-eaed-457c-b64b-1c8b36518b6e")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -11268,7 +13018,7 @@
 		(at 65.975 56.925 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C98"
+		(property "Reference" "C239"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11338,7 +13088,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9288b424-2ffd-415a-a715-1f0342bc7168")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "624c9f30-8a15-4dc1-ba06-864ea8a13aef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57ca7d46-fbf7-471d-9b63-1279e194bd5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fed0e461-23e9-4cb2-8ad3-53a3a976cd22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7f23275-1e76-4c5b-aba5-943329569245")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d27f0e8e-3d81-404f-996d-ef533d0ce28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/9b21d7af-56c7-43b6-9fe7-1a0bc8f5ccbc")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -11433,7 +13250,7 @@
 		(at 83.3 48.95 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C82"
+		(property "Reference" "C229"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11503,7 +13320,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51c4eaad-00e7-4ee8-90f4-5f3a3a377435")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b22f4cd7-9f2f-49d9-88fb-dbb2ffa4df2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e2467bf-fede-4881-90fa-7f21d762ebeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d5f8f0c-98ea-4f2d-ba1d-95ad1d3cb461")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9578acf-06f3-482e-9b88-336c85227283")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "132434ba-eb17-4c6d-a128-49983fd1f077")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/3160a3e3-21ed-4cd3-acb3-1066f25d2247")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -11598,7 +13482,7 @@
 		(at 85.2 40.95 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C27"
+		(property "Reference" "C215"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11668,7 +13552,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3dfee19-8545-4c88-828c-5324fe36bf33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b8695c6-b2f9-494c-a118-8360d019dcbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "608cf348-a46a-4707-a40c-1029defb452f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d51fdf1e-ea8e-49c7-8df6-8e03334d20e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a39de219-ae9e-4b80-a517-428b87f5ea72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14d147f0-4779-4993-9e66-4c09e0fce426")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/34f83489-5ec0-41f1-a093-c51db581f8f0")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -11763,7 +13714,7 @@
 		(at 83.3 36.95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C14"
+		(property "Reference" "C206"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11833,7 +13784,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c579a8a4-da95-4fbc-ad93-76a61344cfb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e10cbec0-6ea7-4da0-a742-1c4bb67a3fe4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08a8f365-22c8-4383-bc07-fce998647304")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52cf61e8-3de7-4f13-a1e6-562a91499309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7d7e9c2-c444-42b0-a4f7-ab5543aa84e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffa4aeea-69fc-4fb8-ad39-8b8d83c05e93")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/6958dd06-a2ed-44b7-889f-27162c47f005")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -12178,7 +14196,7 @@
 		(at 79.52 40.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C26"
+		(property "Reference" "C212"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12248,7 +14266,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a5347bc-ca34-4cd2-964f-13efdbe46368")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b20d2ec4-925a-4d37-a30c-413c0212f3b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fe52e63-acd9-498b-8a4e-6f24cb4053ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c01fe96a-bf67-4db1-867a-9d0284005826")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9184b55-23f3-45b6-9999-c6f8b4ea1360")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52a60ebc-71b1-4b6f-83ac-c087e4d3d992")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/bb28c981-2db8-407b-8b35-e6966124fb86")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -12343,7 +14428,7 @@
 		(at 69.79 52.905 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C85"
+		(property "Reference" "C233"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12413,7 +14498,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76619098-000a-42b4-8541-009fe441c6ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae1ea73b-461f-4692-b33e-4965e55bfc04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "648d4781-2f64-41c7-b065-fae30075ff2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cd91b9a-1672-4237-9cb1-6210fc0398fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "788a16d9-b613-4e6a-befc-5c68a5b24180")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5313d228-c076-4ea9-bc35-cd8c701deaca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/3dc74d06-bdff-4f56-8e4a-7f0b4a3df919")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -12508,7 +14660,7 @@
 		(at 81.42 48.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C83"
+		(property "Reference" "C228"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12578,7 +14730,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16eb2bb9-226e-4193-b17b-92c7e8c55446")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19b490af-f89a-4359-b90c-645d2a360bd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc619323-8455-4ce4-9fb1-7d8c6b0490a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "708891f0-7785-4491-86b5-47435b5f48fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1136f7fd-dc08-4035-8002-eb1c679d1194")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca5bd93e-2564-40e8-84ae-47e75bca50be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/2f4e1d0d-a1bb-442a-89f5-8e0e4a8dbf73")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -12673,7 +14892,7 @@
 		(at 80.17 62.565 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C3"
+		(property "Reference" "C248"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12822,6 +15041,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(path "/dd358ed5-8c16-47db-a479-50be49092a14")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -12916,7 +15136,7 @@
 		(at 85.2 48.95 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C83"
+		(property "Reference" "C230"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12986,7 +15206,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fba67fa-fd3a-4a63-96ab-d3eef09bd976")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40df4cec-6ab8-44ad-8fd8-8ffecb19060d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a89e62bf-39fe-42d1-8a40-4720df7e990f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56ffd3a4-3a45-4f7b-956d-68db37be38dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e01599ea-fc4a-45a4-9695-f36cfaee4154")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0646404e-2348-4632-b86c-0833681786e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/29bc6978-0014-4af6-8fd7-b6d9525989b5")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -13081,7 +15368,7 @@
 		(at 85.2 52.925 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C84"
+		(property "Reference" "C238"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13151,7 +15438,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5a447e2-5a30-42ac-82a8-ab9f0dd0d178")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5ee6fc6-24e7-4f7e-b7d1-0839df5bc561")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eecea4d-8266-4c98-8d6f-b41a0cf24d59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "943b4edd-5156-4be5-a95f-1e97bdf7079f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "730c8a2c-22d4-40e0-aab4-cd6b1828de4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b41de7fa-c0eb-490f-943c-647a5ccf4bbe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/f305ef7e-5d83-415b-baff-8fcd5a9a8714")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -13246,7 +15600,7 @@
 		(at 83.3 56.95 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C107"
+		(property "Reference" "C245"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13316,7 +15670,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4817e679-9330-4856-9b09-5d49ea14c7b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aa4468d-4e01-4a36-95c2-742652e4b266")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1d1435e-c638-4354-9793-e39d04ef1721")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "154c5378-2da5-496f-b714-e5380271ab0f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9000925-b2ac-4f3d-8417-99f64cdfb50b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37c54fb0-9906-4b01-a13c-4745515c7324")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/4d4ffbd8-e05d-408a-ba6c-62a529535205")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -13411,7 +15832,7 @@
 		(at 69.79 40.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C26"
+		(property "Reference" "C210"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13481,7 +15902,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fb6cc54-7c9a-4a43-bf20-d7e84f5a99f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb477156-c29b-4e11-9c2f-7dc10e9eba35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ec4d077-259a-4940-8770-92eab6c288a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e82c5bc1-2b6d-4f84-b348-2d37c223a7bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60d87425-6fd9-49f1-8a95-c2e77e204c71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daa79d11-aa28-414d-a7fc-c35ae3f63a31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/de9440cb-5062-419a-a209-802be8c4aec7")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -13576,7 +16064,7 @@
 		(at 85.2 44.95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C43"
+		(property "Reference" "C222"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13646,7 +16134,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb9fde40-0921-4172-9f7e-1ec95fa55ac8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecf6f6b4-776b-4f8b-8187-c35012755179")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "420fe685-b8b5-4c86-ba12-dfef88aa8d67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5869a2c-2865-474e-9e34-ceedebaccf90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73161eaa-e34b-4a11-bdf3-fdc4df787b7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2223821-1a2f-4609-9ba7-c74c9bc78468")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/bbee14d7-a53e-45e1-8ef8-cd2dff19067e")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -13741,7 +16296,7 @@
 		(at 71.69 40.93 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C27"
+		(property "Reference" "C211"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13811,7 +16366,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b982f5a5-3bbc-4b92-a3e8-986c35c242a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5500589-ba66-4100-9586-bd7f42f4e919")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bb66e8e-dad0-429a-9451-8deb4abd9c52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "586bad58-4703-4667-8e63-75fa58bc67ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65dfd68b-94d8-4638-bf8e-a87fffa05aad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "548b86b0-7d81-4599-b9bb-15078ef5de8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/e1b76858-5143-473e-966f-37381f4e6044")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -14158,7 +16780,7 @@
 		(at 65.975 48.925 90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C69"
+		(property "Reference" "C223"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14228,7 +16850,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea4cb295-78f4-4dde-8c45-f2b05ebf36ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dceb8325-3272-4da0-bdd7-cbfcdb4b87bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15b70c53-e7cd-4d2f-a3d6-2391f6b0180c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b98a1ff0-27ec-4e13-a8d4-ffcbb95598e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e520e75a-238d-4331-b9d9-a9f55b9fa4c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b587d0f-c166-40a9-9e02-72b2435b1a2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/e6184e05-916c-465f-8ef1-6eb61b19138c")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -14323,7 +17012,7 @@
 		(at 79.52 44.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C44"
+		(property "Reference" "C219"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14393,7 +17082,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28d7026e-dbb6-4993-bb7f-82b1d5a12bf2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fd08fc7-bb10-4302-bd45-488c0020840a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35a9a900-ce6e-450b-8229-b293e66c878f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b95ec1df-2140-4b8c-b7a1-0873273c4b36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a45fd1d0-3a6d-4e48-bd59-511faa70f50b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1e85fab-a7fc-41c0-9619-40a51610fc48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/6e6b0cb9-6146-4f5f-a719-ea09af415fd6")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -14488,7 +17244,7 @@
 		(at 69.79 36.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C14"
+		(property "Reference" "C202"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14558,7 +17314,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9371ae35-b3aa-4add-8231-fef570ff8809")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5538827f-65f9-4355-8ffe-cbc3e126f97b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ee97eec-5f4d-48dd-8d18-2e4de15e6556")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4156705a-ed8c-4827-a442-9d1f2cdff49a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d765f52-0eb1-4d0f-abd8-927095ecc368")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37563c33-4fc4-4d11-aeb7-864e11f1d34c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/f9228089-4f72-4e16-a72e-425f9baa3398")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -14653,7 +17476,7 @@
 		(at 71.69 36.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C13"
+		(property "Reference" "C203"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14723,7 +17546,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eff1c227-0d58-4c6f-b00f-32520418cc7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98cfd87d-b3c6-47be-8366-c844403c02f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37e12a8e-7780-497b-979d-ab6e00f035cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16958dd7-bb20-420c-867d-865eeb0ccc38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b931d5b-3820-4ad0-8e19-8d9afdae1e4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "662ebc41-8a07-4301-89b9-5aa5fa12994e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/00f53f86-575d-4f41-8171-ac0ecc30ffaa")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -14818,7 +17708,7 @@
 		(at 79.52 52.905 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C85"
+		(property "Reference" "C235"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14888,7 +17778,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dd1c978-dece-414e-a287-29f3101286d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ed7ffad-243e-4e02-acba-21bf705d113c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c315032-2485-48df-83d6-ec8665f834b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "275b5af1-4413-488d-b1ac-42454ca6bf1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01551681-4109-4f9b-8018-4f399fed1efc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "157e91ca-9679-4280-9949-d12f5448e3ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/013e860b-19e8-4a97-9ec2-d48ffc74c567")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -14983,7 +17940,7 @@
 		(at 69.79 44.93 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C44"
+		(property "Reference" "C217"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15053,7 +18010,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dc36dec-dc38-44bd-a738-fb34d7827f89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ac833b6-75ea-442f-93e4-4295233d14cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b21e22c-acc4-4be6-9223-54b2e89e5a94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f23e79a-822f-49b4-9cb2-50d2d2be9a89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42e754a2-949c-4d78-a570-55dfebde4f84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a2aaee3-b14b-4bbc-913b-6dae13f5fdda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/dbf02340-d865-4f5c-84ef-15619d170593")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -15148,7 +18172,7 @@
 		(at 82.295 62.56 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C2"
+		(property "Reference" "C247"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15297,6 +18321,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(path "/c2d3cbc5-a39e-45bf-aa08-6adbb67eec43")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -15535,6 +18560,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15823,7 +18849,7 @@
 		(at 65.975 52.9 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C97"
+		(property "Reference" "C231"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15893,7 +18919,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d9a25c7-3180-4ceb-8d0c-cfbf14d6f9e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e55b87fc-4595-4dd4-82ce-2c9b74b97615")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1889ffc1-7053-4103-8a1c-6e41927573c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d47c01ea-0cd4-4114-a096-9329bba1b54d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4871810-15cc-470c-a284-1d628e399147")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32ec5eed-e76d-4c71-9818-b25b5b90bfb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/09c560b7-c23a-4839-a207-df591a4ee7e1")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -15988,7 +19081,7 @@
 		(at 67.875 36.925 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C8"
+		(property "Reference" "C201"
 			(at 0 -1.85 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16058,7 +19151,74 @@
 				)
 			)
 		)
+		(property "Farnell" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44435bd6-b52a-4fe8-a28f-67485213e1af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0387219d-b1f3-41bc-b7b6-05fdf03e1d5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdb15b2f-e1e7-46ef-90ed-78b8d6987eb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daa779e1-a27b-4ffd-96e2-ca4fb7857d70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08ee7780-f10e-4cf9-9c11-c08beeaac69e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC1206X7R475K500HT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "677207bc-5f19-4fc5-83c4-d16a048bcff8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
+		(path "/9e73e1e0-406b-48bf-b1e1-c43621d1c5ac")
 		(sheetname "/")
 		(sheetfile "4in1.kicad_sch")
 		(attr smd)
@@ -16297,6 +19457,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -25276,6 +28437,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -25977,6 +29139,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -35411,6 +38574,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -35855,6 +39019,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -37446,6 +40611,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -39743,6 +42909,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -40582,6 +43749,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -41026,6 +44194,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -42955,6 +46124,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -43399,6 +46569,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -44855,6 +48026,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -45814,6 +48986,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -46515,6 +49688,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -47475,6 +50649,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -49462,6 +52637,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -58827,6 +62003,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
