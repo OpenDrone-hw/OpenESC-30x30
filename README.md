@@ -52,8 +52,8 @@ guaranteed only at 10 V gate drive and is typically about 25 % higher at 4.5 V.
 | | |
 |---|---|
 | Firmware | [AM32](https://github.com/am32-firmware/AM32) |
-| Supplied version | 2.21, see [opendrone.be/flash](https://opendrone.be/flash) |
-| Upstream target | `OPENESC_30_F421`, in AM32 releases from 2.22 |
+| Supplied version | 2.21, target `OPENESC_20_F421`. A working board needs no other firmware |
+| Upstream target | `OPENESC_30_F421`, in AM32 releases from 2.22: the same settings as `OPENESC_20_F421`, with its own name. Never flash a generic AT32 target, it can burn the MOSFETs |
 | Bootloader | F421 PB4 ([AM32-bootloader](https://github.com/am32-firmware/AM32-bootloader/releases)) |
 | Settings | [am32.ca](https://am32.ca) |
 
