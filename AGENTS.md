@@ -74,9 +74,9 @@ running it.
 
 ## Firmware
 
-[AM32](https://github.com/am32-firmware/AM32). The bootloader
-(`AM32_F421_BOOTLOADER_PB4_V19.hex`) is loaded first with an ST-LINK; the
-firmware is then flashed and configured in-browser at
+[AM32](https://github.com/am32-firmware/AM32). The AM32 bootloader is loaded
+first with an ST-LINK, then the firmware; which versions ship: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
+Configuration is in-browser at
 [am32.ca](https://am32.ca). Works with Betaflight and any other DShot-capable
 flight controller.
 
