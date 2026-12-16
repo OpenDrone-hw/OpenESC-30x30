@@ -51,10 +51,10 @@ guaranteed only at 10 V gate drive and is typically about 25 % higher at 4.5 V.
 
 | | |
 |---|---|
-| Firmware | [AM32](https://github.com/am32-firmware/AM32/releases), upstream release |
-| Target | `OPENESC_30_F421` |
-| Minimum version | 2.22, the first AM32 release with this target |
-| Bootloader | F421 PB4 V19 ([AM32-bootloader](https://github.com/am32-firmware/AM32-bootloader/releases)) |
+| Firmware | [AM32](https://github.com/am32-firmware/AM32) |
+| Supplied version | 2.21, see [opendrone.be/flash](https://opendrone.be/flash) |
+| Upstream target | `OPENESC_30_F421`, in AM32 releases from 2.22 |
+| Bootloader | F421 PB4 ([AM32-bootloader](https://github.com/am32-firmware/AM32-bootloader/releases)) |
 | Settings | [am32.ca](https://am32.ca) |
 
 Boards ship flashed. Before the first flight:
