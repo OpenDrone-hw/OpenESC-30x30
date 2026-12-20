@@ -7889,7 +7889,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "+BATT")
 			(pinfunction "VBAT+_3")
@@ -7917,7 +7917,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "GND")
 			(pinfunction "GND_4")
@@ -7945,7 +7945,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "/CURR")
 			(pinfunction "CUR_5")
@@ -7973,7 +7973,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "unconnected-(U3-TX-Pad6)")
 			(pinfunction "TX_6")
@@ -8001,7 +8001,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "/M1")
 			(pinfunction "M1_7")
@@ -8029,7 +8029,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "/M2")
 			(pinfunction "M2_8")
@@ -8057,7 +8057,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "/M3")
 			(pinfunction "M3_9")
@@ -8085,7 +8085,7 @@
 			(drill
 				(offset -0.349999 0)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.07352941176)
 			(net "/M4")
 			(pinfunction "M4_10")
@@ -8157,7 +8157,7 @@
 			(drill
 				(offset 0.6 -0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC4/MotorA")
 			(pinfunction "4A_12")
@@ -8187,7 +8187,7 @@
 			(drill
 				(offset 0.599998 0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC4/MotorA")
 			(pinfunction "4A_12")
@@ -8217,7 +8217,7 @@
 			(drill
 				(offset 0.6 0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC4/MotorB")
 			(pinfunction "4B_13")
@@ -8247,7 +8247,7 @@
 			(drill
 				(offset 0.599998 -0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC4/MotorB")
 			(pinfunction "4B_13")
@@ -8277,7 +8277,7 @@
 			(drill
 				(offset 0.6 0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC4/MotorC")
 			(pinfunction "4C_14")
@@ -8307,7 +8307,7 @@
 			(drill
 				(offset 0.6 -0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC4/MotorC")
 			(pinfunction "4C_14")
@@ -8337,7 +8337,7 @@
 			(drill
 				(offset 0.6 0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC3/MotorA")
 			(pinfunction "3B_15")
@@ -8367,7 +8367,7 @@
 			(drill
 				(offset 0.6 -0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC3/MotorA")
 			(pinfunction "3B_15")
@@ -8397,7 +8397,7 @@
 			(drill
 				(offset 0.6 0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC3/MotorB")
 			(pinfunction "3C_16")
@@ -8427,7 +8427,7 @@
 			(drill
 				(offset 0.6 -0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC3/MotorB")
 			(pinfunction "3C_16")
@@ -8457,7 +8457,7 @@
 			(drill
 				(offset 0.599998 0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC3/MotorC")
 			(pinfunction "3A_17")
@@ -8487,7 +8487,7 @@
 			(drill
 				(offset 0.6 -0.924998)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC3/MotorC")
 			(pinfunction "3A_17")
@@ -8517,7 +8517,7 @@
 			(drill
 				(offset 0.599998 -0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC2/MotorC")
 			(pinfunction "2A_18")
@@ -8547,7 +8547,7 @@
 			(drill
 				(offset 0.6 0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC2/MotorC")
 			(pinfunction "2A_18")
@@ -8577,7 +8577,7 @@
 			(drill
 				(offset 0.6 -0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC2/MotorB")
 			(pinfunction "2C_19")
@@ -8607,7 +8607,7 @@
 			(drill
 				(offset 0.599998 0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC2/MotorB")
 			(pinfunction "2C_19")
@@ -8637,7 +8637,7 @@
 			(drill
 				(offset 0.6 -0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC2/MotorA")
 			(pinfunction "2B_20")
@@ -8667,7 +8667,7 @@
 			(drill
 				(offset 0.6 0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC2/MotorA")
 			(pinfunction "2B_20")
@@ -8697,7 +8697,7 @@
 			(drill
 				(offset 0.6 -0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC1/MotorC")
 			(pinfunction "1C_21")
@@ -8727,7 +8727,7 @@
 			(drill
 				(offset 0.6 0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC1/MotorC")
 			(pinfunction "1C_21")
@@ -8757,7 +8757,7 @@
 			(drill
 				(offset 0.6 -0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC1/MotorB")
 			(pinfunction "1B_22")
@@ -8787,7 +8787,7 @@
 			(drill
 				(offset 0.6 0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC1/MotorB")
 			(pinfunction "1B_22")
@@ -8817,7 +8817,7 @@
 			(drill
 				(offset 0.599998 -0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC1/MotorA")
 			(pinfunction "1A_23")
@@ -8847,7 +8847,7 @@
 			(drill
 				(offset 0.6 0.924999)
 			)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
 			(net "/ESC1/MotorA")
 			(pinfunction "1A_23")
