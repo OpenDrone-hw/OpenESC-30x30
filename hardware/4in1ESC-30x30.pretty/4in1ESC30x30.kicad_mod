@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "0f95fea5-b10d-415b-a5ca-13e825cb6fa4")
+		(uuid "b75484ed-f21b-4e84-b0c0-35ac10f9bd70")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "02aa21cb-9a2e-4341-b6c4-3e5993398d06")
+		(uuid "72ff316a-9a7d-4770-b448-673d390cb410")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dae33a37-6c99-4684-ad09-882afd3404e9")
+		(uuid "c07cd7f2-cf1d-4996-a42f-e0b50892abbc")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bc768071-687d-48b1-8065-9953eff6d656")
+		(uuid "4454f7a5-49aa-4b82-83e1-3c908ad869bc")
 		(effects
 			(font
 				(size 1 1)
@@ -2837,33 +2837,33 @@
 	)
 	(pad "1" thru_hole roundrect
 		(at -3.167 23.599999 270)
-		(size 6.5 15)
+		(size 5.3 15)
 		(drill 1
-			(offset -0.999999 5.000429)
+			(offset -0.399999 5.000428)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(roundrect_rratio 0.2076923077)
+		(roundrect_rratio 0.2547169811)
 		(thermal_bridge_angle 45)
 		(uuid "03070d0c-f9d1-45e9-8d10-b69079557e56")
 	)
 	(pad "2" thru_hole roundrect
 		(at 4.033 23.599999 270)
-		(size 6.5 15)
+		(size 5.3 15)
 		(drill 1
-			(offset -0.999999 -4.999569)
+			(offset -0.399999 -4.999568)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(roundrect_rratio 0.2076923077)
+		(roundrect_rratio 0.2547169811)
 		(thermal_bridge_angle 45)
 		(uuid "d343a19c-bf23-4130-8558-9aadf3756e34")
 	)
 	(pad "3" smd roundrect
 		(at -4.81743 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -2886,9 +2886,9 @@
 	)
 	(pad "4" smd roundrect
 		(at -3.31743 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -2911,9 +2911,9 @@
 	)
 	(pad "5" smd roundrect
 		(at -1.81743 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -2936,9 +2936,9 @@
 	)
 	(pad "6" smd roundrect
 		(at -0.31743 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -2961,9 +2961,9 @@
 	)
 	(pad "7" smd roundrect
 		(at 1.18257 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -2986,9 +2986,9 @@
 	)
 	(pad "8" smd roundrect
 		(at 2.68257 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -3011,9 +3011,9 @@
 	)
 	(pad "9" smd roundrect
 		(at 4.18257 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -3036,9 +3036,9 @@
 	)
 	(pad "10" smd roundrect
 		(at 5.68257 -19.9 270)
-		(size 4.4 1)
+		(size 4.099999 1)
 		(drill
-			(offset -0.199999 0)
+			(offset -0.349999 0)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.07352941176)
@@ -3093,9 +3093,9 @@
 	)
 	(pad "12" smd roundrect
 		(at -19.77783 -11.7 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3120,9 +3120,9 @@
 	)
 	(pad "12" smd roundrect
 		(at -19.777829 -14.5 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.599999 0.699999)
+			(offset 0.599998 0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3147,9 +3147,9 @@
 	)
 	(pad "13" smd roundrect
 		(at -19.77783 -9.2 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3174,9 +3174,9 @@
 	)
 	(pad "13" smd roundrect
 		(at -19.77783 -6.4 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.599999 -0.699999)
+			(offset 0.599998 -0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3201,9 +3201,9 @@
 	)
 	(pad "14" smd roundrect
 		(at -19.77783 -3.9 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3228,9 +3228,9 @@
 	)
 	(pad "14" smd roundrect
 		(at -19.77783 -1.1 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3255,9 +3255,9 @@
 	)
 	(pad "15" smd roundrect
 		(at -19.77783 1.4 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3282,9 +3282,9 @@
 	)
 	(pad "15" smd roundrect
 		(at -19.77783 4.2 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3309,9 +3309,9 @@
 	)
 	(pad "16" smd roundrect
 		(at -19.77783 6.7 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3336,9 +3336,9 @@
 	)
 	(pad "16" smd roundrect
 		(at -19.77783 9.5 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3363,9 +3363,9 @@
 	)
 	(pad "17" smd roundrect
 		(at -19.77783 12 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.599999 0.699999)
+			(offset 0.599998 0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3390,9 +3390,9 @@
 	)
 	(pad "17" smd roundrect
 		(at -19.777829 14.8 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924998)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3417,9 +3417,9 @@
 	)
 	(pad "18" smd roundrect
 		(at 20.64297 -14.5 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.599999 -0.699999)
+			(offset 0.599998 -0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3444,9 +3444,9 @@
 	)
 	(pad "18" smd roundrect
 		(at 20.64297 -11.7 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3471,9 +3471,9 @@
 	)
 	(pad "19" smd roundrect
 		(at 20.64297 -9.2 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3498,9 +3498,9 @@
 	)
 	(pad "19" smd roundrect
 		(at 20.64297 -6.4 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.599999 0.699999)
+			(offset 0.599998 0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3525,9 +3525,9 @@
 	)
 	(pad "20" smd roundrect
 		(at 20.64297 -3.9 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3552,9 +3552,9 @@
 	)
 	(pad "20" smd roundrect
 		(at 20.64297 -1.1 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3579,9 +3579,9 @@
 	)
 	(pad "21" smd roundrect
 		(at 20.64297 1.4 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3606,9 +3606,9 @@
 	)
 	(pad "21" smd roundrect
 		(at 20.64297 4.2 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3633,9 +3633,9 @@
 	)
 	(pad "22" smd roundrect
 		(at 20.64297 6.7 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 -0.699999)
+			(offset 0.6 -0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3660,9 +3660,9 @@
 	)
 	(pad "22" smd roundrect
 		(at 20.64297 9.5 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3687,9 +3687,9 @@
 	)
 	(pad "23" smd roundrect
 		(at 20.64297 12 270)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.599999 -0.699999)
+			(offset 0.599998 -0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
@@ -3714,9 +3714,9 @@
 	)
 	(pad "23" smd roundrect
 		(at 20.64297 14.8 90)
-		(size 2.2 5)
+		(size 2.2 4.55)
 		(drill
-			(offset 0.6 0.699999)
+			(offset 0.6 0.924999)
 		)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
