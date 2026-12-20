@@ -41,7 +41,7 @@ is 8-20 V at pin 4 (VCC). See the [2S limit](README.md#specifications).
 | LDO | U15 | TLV76733DRVR, WSON-6 | C2848334 | +10 V to +3V3 |
 | Connector | J1 | SM08B-SRSS-TB, JST SH 8-pin | C160407 | Also broken out as solder pads. |
 | Bulk electrolytic. | / | 470 uF 50V | / | To be installed on the battery connector by the user. |
-| Bulk ceramic | See PCB | 4.7 uF 1206, X7R 50 V | C380366 | 52 fitted |
+| Bulk ceramic | C2, C3, C6, C200-C248 | 4.7 uF 1206, X7R 50 V | C380366 | 52 fitted, root sheet |
 
 ## Connectors and I/O
 
@@ -64,12 +64,6 @@ bidirectional extended DShot instead. J1 pin 4 and the solder pad marked `X`
 (U3 pad 6) are separate, unconnected pads. Each motor signal goes through
 220 Ω to PB4 (pin 25) on its own MCU.
 
-## Layout rules
-
-Bulk capacitors on +BATT and GND exist on the PCB without matching schematic
-symbols. Update-from-schematic would delete them: check what it removes before
-running it.
-
 ## Firmware
 
 [AM32](https://github.com/am32-firmware/AM32). The AM32 bootloader is loaded
@@ -85,7 +79,7 @@ flight controller.
 | Maintainer | @Just4Stan (Discord: juststan_) |
 | KiCad project | `hardware/4in1.kicad_pro` |
 | Root schematic | `hardware/4in1.kicad_sch` (power, current sense, connector) plus `hardware/ESC.kicad_sch`, one channel instantiated 4x |
-| Board | `hardware/4in1.kicad_pcb`, 6 layers, 1.6 mm nominal (1.69 mm in KiCad), 2 oz outer copper, 1 oz inner copper. |
+| Board | `hardware/4in1.kicad_pcb`, 6 layers, 1.6 mm, 2 oz outer copper, 1 oz inner copper. |
 | Fixtures | [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures): `OpenESC-30x30-QC/` press-contact QC fixture, `OpenESC-30x30-Flashing/` ST-LINK pogo-pin jig |
 | Local library | `hardware/components.kicad_sym`, `hardware/4in1ESC-30x30.pretty/`, `hardware/4in1ESC-30x30.3dshapes/`. Frozen pre-consolidation libraries: use them, do not add new parts to them. They also hold `C_0402_WIDE` (the board's 0402 footprint for the 50 V 100 nF caps) and byte-identical copies of the KiCad 3D models the board uses that `KiCad-Library` does not carry, so no footprint or model resolves to KiCad's machine-global libraries |
 | Shared library | `hardware/KiCad-Library/`, pinned submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; 3D models and exact component datasheets resolve through `OPENDRONE_LIB` |
