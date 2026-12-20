@@ -2865,7 +2865,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "9063ab0f-7006-47a2-832b-5cc257081979")
 		(padstack
@@ -2890,7 +2890,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "b67d3492-e79f-48e2-9af4-b37109e329d6")
 		(padstack
@@ -2915,7 +2915,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "f68dff33-1e57-4d04-bb3b-5275f2fb0944")
 		(padstack
@@ -2940,7 +2940,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "edb48ce5-de79-441b-9ea7-8640aa7a5d6c")
 		(padstack
@@ -2965,7 +2965,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "40f46d1c-da09-4a9b-a56f-74092a49f43a")
 		(padstack
@@ -2990,7 +2990,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "2b661315-0d0b-451a-b7fa-0eb0eaa61711")
 		(padstack
@@ -3015,7 +3015,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "74d9629e-f6ca-432e-80ad-f65075f923cf")
 		(padstack
@@ -3040,7 +3040,7 @@
 		(drill
 			(offset -0.349999 0)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.07352941176)
 		(uuid "4e077ffc-a498-41de-9660-2a93a097656d")
 		(padstack
@@ -3097,7 +3097,7 @@
 		(drill
 			(offset 0.6 -0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "7f2c7667-2745-4748-babe-7e895f1abc45")
 		(padstack
@@ -3124,7 +3124,7 @@
 		(drill
 			(offset 0.599998 0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "ed57cc3c-7ba2-4836-a91d-06ef5a34bdce")
 		(padstack
@@ -3151,7 +3151,7 @@
 		(drill
 			(offset 0.6 0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "17eb29f6-6257-4caf-9e98-47941e21597e")
 		(padstack
@@ -3178,7 +3178,7 @@
 		(drill
 			(offset 0.599998 -0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "cf798a8c-255a-4d48-b48a-4614d6af2180")
 		(padstack
@@ -3205,7 +3205,7 @@
 		(drill
 			(offset 0.6 0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "c55091e9-28c9-435f-a350-6b0ffb90b3c9")
 		(padstack
@@ -3232,7 +3232,7 @@
 		(drill
 			(offset 0.6 -0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "080b4c76-148a-4a92-9122-472a9f0ef25d")
 		(padstack
@@ -3259,7 +3259,7 @@
 		(drill
 			(offset 0.6 0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "8a84b3d8-ea7a-4b3f-8381-5b153573e3f9")
 		(padstack
@@ -3286,7 +3286,7 @@
 		(drill
 			(offset 0.6 -0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "b46ce87b-4197-4081-8c13-2a5286d6eb85")
 		(padstack
@@ -3313,7 +3313,7 @@
 		(drill
 			(offset 0.6 0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "daccb925-2186-4bbf-bf28-48a46320b869")
 		(padstack
@@ -3340,7 +3340,7 @@
 		(drill
 			(offset 0.6 -0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "faee7c9e-d3d2-4455-919b-367bb23e8d99")
 		(padstack
@@ -3367,7 +3367,7 @@
 		(drill
 			(offset 0.599998 0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "3b9ebda4-be2b-4ac7-8c9d-d6f9e4b61a34")
 		(padstack
@@ -3394,7 +3394,7 @@
 		(drill
 			(offset 0.6 -0.924998)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "824d32d0-28c0-4700-8c9f-3fb3d1f20577")
 		(padstack
@@ -3421,7 +3421,7 @@
 		(drill
 			(offset 0.599998 -0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "a6b41ce1-4b3c-4afd-893e-6a8deccc6f5c")
 		(padstack
@@ -3448,7 +3448,7 @@
 		(drill
 			(offset 0.6 0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "7832b6e0-04e3-490b-b948-83415c12ad00")
 		(padstack
@@ -3475,7 +3475,7 @@
 		(drill
 			(offset 0.6 -0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "97cfcd72-3acf-4911-8dc7-c2511a985587")
 		(padstack
@@ -3502,7 +3502,7 @@
 		(drill
 			(offset 0.599998 0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "eff66351-3364-46c3-9cf6-3fc037562bea")
 		(padstack
@@ -3529,7 +3529,7 @@
 		(drill
 			(offset 0.6 -0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "6d4b67d2-1b43-4c6b-a92a-d2eecbdc9447")
 		(padstack
@@ -3556,7 +3556,7 @@
 		(drill
 			(offset 0.6 0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "6bc0d6d1-1ed3-4ce1-a709-e5b08381edc2")
 		(padstack
@@ -3583,7 +3583,7 @@
 		(drill
 			(offset 0.6 -0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "16bc9fa0-85c2-4ea7-bae7-e3c4029f1a27")
 		(padstack
@@ -3610,7 +3610,7 @@
 		(drill
 			(offset 0.6 0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "ea86b30d-f10e-470f-992f-d65a97a85d9b")
 		(padstack
@@ -3637,7 +3637,7 @@
 		(drill
 			(offset 0.6 -0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "a7211e11-8893-4c43-a17a-fe65bd2981c6")
 		(padstack
@@ -3664,7 +3664,7 @@
 		(drill
 			(offset 0.6 0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "6ba69264-0ab7-4415-a4ea-8606e96cd694")
 		(padstack
@@ -3691,7 +3691,7 @@
 		(drill
 			(offset 0.599998 -0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "d45cce82-0f8e-48eb-8748-c67be3308612")
 		(padstack
@@ -3718,7 +3718,7 @@
 		(drill
 			(offset 0.6 0.924999)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "3c8f87cf-f2df-4432-ac12-25cdf844976d")
 		(padstack
