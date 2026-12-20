@@ -8635,7 +8635,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 55.88 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9339,7 +9339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 93.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -9498,7 +9498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 116.84 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -10047,7 +10047,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 147.32 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10985,7 +10985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 33.02 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11301,7 +11301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 78.74 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -11537,7 +11537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 78.74 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11696,7 +11696,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 109.22 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11932,7 +11932,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 71.12 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -12091,7 +12091,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 40.64 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -12250,7 +12250,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 71.12 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -12568,7 +12568,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 25.4 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -12727,7 +12727,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -12886,7 +12886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 33.02 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13122,7 +13122,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 139.7 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -13671,7 +13671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 71.12 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14446,7 +14446,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 124.46 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -14842,7 +14842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 33.02 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -15001,7 +15001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 109.22 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15470,7 +15470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 132.08 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16169,7 +16169,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16559,7 +16559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 93.98 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -16878,7 +16878,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 101.6 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -17582,7 +17582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 48.26 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -17895,7 +17895,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 124.46 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18829,7 +18829,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 93.98 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -19143,7 +19143,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 25.4 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -19379,7 +19379,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 116.84 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -20006,7 +20006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -20551,7 +20551,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 63.5 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -21332,7 +21332,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 55.88 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -21491,7 +21491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 139.7 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -22080,7 +22080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -22651,7 +22651,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 78.74 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -23494,7 +23494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 40.64 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -23653,7 +23653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 86.36 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -23812,7 +23812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 63.5 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -23971,7 +23971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 55.88 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -24931,7 +24931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 86.36 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25167,7 +25167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 124.46 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -25326,7 +25326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 101.6 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -25797,7 +25797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 40.64 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -26110,7 +26110,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 132.08 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -26346,7 +26346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 63.5 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -26582,7 +26582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 132.08 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -26818,7 +26818,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 116.84 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -27054,7 +27054,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 109.22 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -27213,7 +27213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 78.74 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -27449,7 +27449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 101.6 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -27768,7 +27768,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 48.26 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -28158,7 +28158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 92.71 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -28702,7 +28702,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 147.32 193.04 0)
 			(hide yes)
 			(show_name no)
