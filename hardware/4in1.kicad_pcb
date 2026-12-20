@@ -185,6 +185,7 @@
 	(property "DOC_RATING" "2S-8S input; 60 A per channel; ~330 A current-sense full-scale")
 	(property "DOC_TAGLINE" "AM32 4-in-1 BLDC ESC, 4x independent AT32F421 channels, DShot")
 	(property "DOC_VARIANT" "30×30")
+	(property "OPENDRONE_LIB" "${KIPRJMOD}/KiCad-Library")
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "023d1c3f-7ac0-404f-a24c-9fd0cdaf9fde")
