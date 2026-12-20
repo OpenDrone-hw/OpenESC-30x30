@@ -88,8 +88,6 @@ flight controller.
 
 The project is named `4in1`, not after the repo. Renaming it would break the
 fab archive names, the release assets and the website board art, so it stays.
-Use `hardware/4in1.kicad_pcb` for the standalone board; the older
-`hardware/4in1-panel.kicad_pcb` combines two board sizes.
 
 ## Environment
 
