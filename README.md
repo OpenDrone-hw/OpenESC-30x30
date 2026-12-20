@@ -31,7 +31,7 @@ standard 8-pin connector.
 | Current sense | On-board, 330 A |
 | FC connector | JST-SH 8-pin |
 | Mounting | 30.5 x 30.5 mm, 4.0 mm holes |
-| Dimensions | 41.6 x 42.5 mm |
+| Dimensions | 44.4 x 44.9 mm |
 | PCB | 6-layer, 1.6 mm, 2 oz copper |
 
 **2S.** The gate drivers ([NSG2065Q](https://github.com/OpenDrone-hw/KiCad-Library/blob/a0173b7d0da858393d75821ce3bcb744eac48778/datasheet/NSG2065Q.pdf#page=5))
