@@ -11537,7 +11537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 78.74 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -22080,7 +22080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -28158,7 +28158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "X5R 50V"
+		(property "Datasheet" "X7R 50V"
 			(at 92.71 67.31 0)
 			(hide yes)
 			(show_name no)
