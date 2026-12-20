@@ -3943,7 +3943,7 @@
 		)
 		(uuid "4366444d-0fb1-4f88-a2e3-23896f688f7b")
 	)
-	(text "XRS280N03C selected (C50314140, 30V/280A/0.5mÎ©, PDFN-8L 5Ã6, drop-in footprint)"
+	(text "SP40N01GHNK fitted (40V, PDFN-8L 5x6). Any replacement needs 40V or more for 8S."
 		(exclude_from_sim no)
 		(at 240.03 151.638 0)
 		(effects
