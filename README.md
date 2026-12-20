@@ -16,8 +16,6 @@ standard 8-pin connector.
 [![Video](https://img.shields.io/badge/YouTube-How%20Drone%20ESCs%20Work-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=TwAmmPxOpTM)
 [![OSHWA](https://img.shields.io/badge/OSHWA-BE000029-0099b0)](https://certification.oshwa.org/be000029.html)
 
-Maintained by [@Just4Stan](https://github.com/Just4Stan).
-
 ## Specifications
 
 | | |
@@ -26,16 +24,15 @@ Maintained by [@Just4Stan](https://github.com/Just4Stan).
 | Firmware | AM32 |
 | ESC protocol | DShot, bidirectional |
 | Telemetry | Extended DShot |
-| Input | 2-8S LiPo (6.0-33.6 V), see the 2S note |
-| Bulk capacitor | Required: solder the included 470 µF 50 V low-ESR capacitor across the battery pads, with short leads |
+| Input | 2-8S LiPo (6.0-33.6 V) |
 | BEC | None |
 | MCU | One per motor |
 | MOSFETs | 6 per motor |
-| Current sense | 10 mV/A nominal, all four channels combined |
+| Current sense | On-board, 330 A |
 | FC connector | JST-SH 8-pin |
 | Mounting | 30.5 x 30.5 mm, 4.0 mm holes |
 | Dimensions | 41.6 x 42.5 mm |
-| PCB | 6 layers, 1.6 mm nominal, 2 oz outer and 1 oz inner copper |
+| PCB | 6-layer, 1.6 mm, 2 oz copper |
 
 **2S.** The gate drivers ([NSG2065Q](https://github.com/OpenDrone-hw/KiCad-Library/blob/a0173b7d0da858393d75821ce3bcb744eac48778/datasheet/NSG2065Q.pdf#page=5))
 run from a 10 V buck ([LMR54406](https://github.com/OpenDrone-hw/KiCad-Library/blob/a0173b7d0da858393d75821ce3bcb744eac48778/datasheet/LMR54406.pdf)).
@@ -57,18 +54,14 @@ guaranteed only at 10 V gate drive and is typically about 25 % higher at 4.5 V.
 
 Boards ship flashed. Before the first flight:
 
-1. Solder the included low-ESR capacitor across the battery pads.
+1. Solder the included 470 uF 50 V low-ESR capacitor across the battery pads, with short leads. It is required.
 2. Power up the first time through a smoke stopper or a current-limited supply. With no throttle signal the ESC beeps every few seconds and draws almost nothing. If it draws more than about 0.5 A at idle, unplug at once.
 3. Props off: check each motor's direction in Betaflight or am32.ca before fitting props.
 
-## In the line
-
-What pairs with what, and what is available:
-[opendrone.be](https://opendrone.be).
-
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md). What pairs with what, and what is
+available: [opendrone.be](https://opendrone.be).
 
 ## License
 
