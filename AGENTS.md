@@ -130,3 +130,4 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 ## By task
 
 - Render the board for the README: `$KPY <hardware-tooling>/hardware/kicad/render_board.py hardware/4in1.kicad_pcb --outdir images`, KiCad closed.
+- After a board change, list what is now stale (README renders, release, web board art and 3D, production pack): `python3 <hardware-tooling>/hardware/derived_check.py .`; outputs and their sources are in `derived.json`, `--rebuild <output>` regenerates one.
