@@ -116,7 +116,7 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 | Rev | Date | Change |
 |---|---|---|
 | Rev3.4 | 2026-12-20 | Export `OpenESC-30x30-rev3.4`. New outline, 44.4 x 44.9 mm, with larger edge solder pads (motor and battery solder pads at least 1 mm from the nearest component body; the signal pad row is not, about 0.8 mm from Q17 and Q19; JST connector moved); two 1.0 mm plated capacitor-lead holes 0.5 mm from the edge; 1.6 mm stackup, 2 oz outer, 1 oz inner copper; footprint silkscreen removed; bulk capacitors in the schematic and the BOM. Gate driver stays NSG2065Q. |
-| [Rev3.3.1](https://github.com/OpenDrone-hw/OpenESC-30x30/releases/tag/rev3.3.1) | 2026-10-02 | Source only. CCTC TCC1206X7R475K500HT bulk capacitors. The PDF and STEP downloads belong to Rev3.3. |
+| [Rev3.3.1](https://github.com/OpenDrone-hw/OpenESC-30x30/releases/tag/rev3.3.1) | 2026-10-02 | CCTC TCC1206X7R475K500HT bulk capacitors. Schematic PDF and STEP downloads on the release. |
 | Rev3.3 | 2026-08-25 | Export `OpenESC-30x30-rev3.3`. Silkscreen brand: incutec. |
 | Rev3.2 | 2026-08-22 | Export `OpenESC-30x30-rev3.2`. Matched input network at the current-sense amplifier (R89/R90 1k, C40/C41 100n 50V, C42 1u) against the high-side common-mode feedthrough. |
 | Rev3.1 | 2026-08-14 | Export `30x30-Rev3.1` |
