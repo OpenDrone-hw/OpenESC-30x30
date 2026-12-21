@@ -66,11 +66,16 @@ bidirectional extended DShot instead. J1 pin 4 and the solder pad marked `X`
 
 ## Firmware
 
-[AM32](https://github.com/am32-firmware/AM32). The AM32 bootloader is loaded
-first with an ST-LINK, then the firmware; which versions ship: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
-Configuration is in-browser at
-[am32.ca](https://am32.ca). Works with Betaflight and any other DShot-capable
-flight controller.
+AM32 2.21 from the [OpenDrone AM32 fork](https://github.com/OpenDrone-hw/AM32/tree/feat/openesc-20-target),
+target `OPENESC_20_F421` (the same image as OpenESC-20x20), on bootloader F421
+PB4 V17 with the AM32 EEPROM v4 defaults. The shipped build and the update
+advice: [opendrone.be/guides/flash](https://opendrone.be/guides/flash)
+(machine-readable: [/api/firmware.json](https://opendrone.be/api/firmware.json)).
+Upstream AM32 has the `OPENESC_30_F421` target from 2.22 on; never flash a
+generic AT32 target. The bootloader is loaded first with an ST-LINK, then the
+firmware and the EEPROM defaults; the sequence and addresses are in the
+[OpenESC-20x20 flash script](https://github.com/OpenDrone-hw/OpenESC-20x20/blob/main/hardware/flash_openesc20.sh). Configuration is in-browser at [am32.ca](https://am32.ca).
+Works with Betaflight and any other DShot-capable flight controller.
 
 ## Repo
 
