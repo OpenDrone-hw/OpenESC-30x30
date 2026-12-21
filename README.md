@@ -48,7 +48,7 @@ guaranteed only at 10 V gate drive and is typically about 25 % higher at 4.5 V.
 
 | | |
 |---|---|
-| Firmware | [AM32](https://github.com/am32-firmware/AM32) |
+| Firmware | [AM32](https://github.com/am32-firmware/AM32), built from the [OpenDrone AM32 fork](https://github.com/OpenDrone-hw/AM32/tree/feat/openesc-20-target) |
 | Version it ships with, the file that belongs on it, bootloader | [opendrone.be/guides/flash](https://opendrone.be/guides/flash) |
 | Settings | [am32.ca](https://am32.ca) |
 
