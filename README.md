@@ -22,6 +22,7 @@ standard 8-pin connector.
 |---|---|
 | Continuous | 60 A / channel |
 | Firmware | AM32 |
+| PWM frequency | 8-96 kHz |
 | ESC protocol | DShot, bidirectional |
 | Telemetry | Extended DShot |
 | Input | 2-8S LiPo (6.0-33.6 V) |
