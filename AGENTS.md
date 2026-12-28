@@ -32,8 +32,8 @@ is 8-20 V at pin 4 (VCC). See the [2S limit](README.md#specifications).
 | Function | Ref | Part | LCSC | Note |
 |---|---|---|---|---|
 | Motor MCU, x4 | U2, U5, U7, U9 | AT32F421G8U7, QFN-28 | C2765098 | One per channel |
-| Gate driver, x4 | U4, U6, U8, U10 | NSG2065Q, QFN-24 | C41414478 | Standard footprint, many alternatives exist. Exposed pad 25 tied to GND, 15 Ω gate resistors |
-| Power MOSFET, x24 | Q1-Q24 | SP40N01GHNK, PDFN-8L 5x6 | C22385416 | 40 V, 6 per channel. Standard 5x6 DFN footprint, many alternatives exist. |
+| Gate driver, x4 | U4, U6, U8, U10 | NSG2065Q, QFN-24 | C41414478 | Standard footprint. Exposed pad 25 tied to GND, 15 Ω gate resistors |
+| Power MOSFET, x24 | Q1-Q24 | SP40N01GHNK, PDFN-8L 5x6 | C22385416 | 40 V, 6 per channel. Standard 5x6 DFN footprint. |
 | Current sense amp | U12 | INA186A3IDCKR, SC-70-6 | C2058245 | 100 V/V, board level high side |
 | Current shunt, x2 parallel | Rsense1, Rsense2 | 0.2 mOhm 2512 | C695806 | 0.1 mOhm combined |
 | Buck | U13 | LMR54406DBVR, SOT-23-6 | C5219316 | 1.1 MHz, 0.6 A; FB 115k/10k against 0.8 V for 10.0 V out |
@@ -66,16 +66,10 @@ bidirectional extended DShot instead. J1 pin 4 and the solder pad marked `X`
 
 ## Firmware
 
-AM32 2.21 from the [OpenDrone AM32 fork](https://github.com/OpenDrone-hw/AM32/tree/feat/openesc-20-target),
-target `OPENESC_20_F421` (the same image as OpenESC-20x20), on bootloader F421
-PB4 V17 with the AM32 EEPROM v4 defaults. The shipped build and the update
-advice: [opendrone.be/guides/flash](https://opendrone.be/guides/flash)
-(machine-readable: [/api/firmware.json](https://opendrone.be/api/firmware.json)).
-Upstream AM32 has the `OPENESC_30_F421` target from 2.22 on; never flash a
-generic AT32 target. The bootloader is loaded first with an ST-LINK, then the
-firmware and the EEPROM defaults; the sequence and addresses are in the
-[OpenESC-20x20 flash script](https://github.com/OpenDrone-hw/OpenESC-20x20/blob/main/hardware/flash_openesc20.sh). Configuration is in-browser at [am32.ca](https://am32.ca).
-Works with Betaflight and any other DShot-capable flight controller.
+AM32. The version it ships with, the bootloader and the file for an update:
+[opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json). Never flash a
+generic AT32 target. First flash with an ST-LINK:
+[flash script of the OpenESC-20x20](https://github.com/OpenDrone-hw/OpenESC-20x20/blob/main/hardware/flash_openesc20.sh).
 
 ## Repo
 
@@ -84,12 +78,10 @@ Works with Betaflight and any other DShot-capable flight controller.
 | Maintainer | @Just4Stan (Discord: juststan_) |
 | KiCad project | `hardware/4in1.kicad_pro` |
 | Root schematic | `hardware/4in1.kicad_sch` (power, current sense, connector) plus `hardware/ESC.kicad_sch`, one channel instantiated 4x |
-| Board | `hardware/4in1.kicad_pcb`, 6 layers, 1.6 mm, 2 oz outer copper, 1 oz inner copper. |
-| Fixtures | [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures) (archived): `OpenESC-30x30-QC/` contact bed and `OpenESC-30x30-Flashing/` SWD flash board of batch 1 |
-| Local library | `hardware/components.kicad_sym`, `hardware/4in1ESC-30x30.pretty/`, `hardware/4in1ESC-30x30.3dshapes/`. Frozen pre-consolidation libraries: use them, do not add new parts to them. They also hold `C_0402_WIDE` (the board's 0402 footprint for the 50 V 100 nF caps) and byte-identical copies of the KiCad 3D models the board uses that `KiCad-Library` does not carry. Every 3D model resolves through `${KIPRJMOD}` or `OPENDRONE_LIB`, none through KiCad's machine-global model folders. The footprint library links of the standard passives and test points still name KiCad's own libraries (`Resistor_SMD`, `Capacitor_SMD`, `TestPoint`), which the project `fp-lib-table` does not list; the board keeps its own copies of those footprints |
+| Board | `hardware/4in1.kicad_pcb` |
+| Local library | `hardware/components.kicad_sym`, `hardware/4in1ESC-30x30.pretty/`, `hardware/4in1ESC-30x30.3dshapes/`. Old libraries: use them, add no new parts. They also hold `C_0402_WIDE` (the board's 0402 footprint for the 50 V 100 nF caps) and byte-identical copies of the KiCad 3D models the board uses that `KiCad-Library` does not carry. Every 3D model resolves through `${KIPRJMOD}` or `OPENDRONE_LIB`, none through KiCad's machine-global model folders. The footprint library links of the standard passives and test points still name KiCad's own libraries (`Resistor_SMD`, `Capacitor_SMD`, `TestPoint`), which the project `fp-lib-table` does not list; the board keeps its own copies of those footprints |
 | Shared library | `hardware/KiCad-Library/`, pinned submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; 3D models and exact component datasheets resolve through `OPENDRONE_LIB` |
 | Design rules | `hardware/4in1.kicad_dru` |
-| Board setup | 6 layers, 0.09 mm clearance and track, 0.16mm on outer layers (2 oz), via 0.35 on 0.20 drill |
 
 The project is named `4in1`, not after the repo. Renaming it would break the
 fab archive names, the release assets and the website board art, so it stays.
@@ -105,29 +97,10 @@ kicad-cli pcb drc --schematic-parity --refill-zones hardware/4in1.kicad_pcb
 kicad-cli sch export netlist --format kicadsexpr -o /tmp/4in1.net hardware/4in1.kicad_sch
 ```
 
-This board has no board-specific scripts; any it gets go in a `tools` folder under `hardware`.
-
 ## Rules
 
 The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#board-rules) apply. Only what differs for this board is listed here.
 
 ## Revisions
 
-| Rev | Date | Change |
-|---|---|---|
-| Rev3.4 | 2026-12-20 | Export `OpenESC-30x30-rev3.4`. New outline, 44.4 x 44.9 mm, with larger edge solder pads (motor and battery solder pads at least 1 mm from the nearest component body; the signal pad row is not, about 0.8 mm from Q17 and Q19; JST connector moved); two 1.0 mm plated capacitor-lead holes 0.5 mm from the edge; 1.6 mm stackup, 2 oz outer, 1 oz inner copper; footprint silkscreen removed; bulk capacitors in the schematic and the BOM. Gate driver stays NSG2065Q. |
-| [Rev3.3.1](https://github.com/OpenDrone-hw/OpenESC-30x30/releases/tag/rev3.3.1) | 2026-10-02 | CCTC TCC1206X7R475K500HT bulk capacitors. Schematic PDF and STEP downloads on the release. |
-| Rev3.3 | 2026-08-25 | Export `OpenESC-30x30-rev3.3`. Silkscreen brand: incutec. |
-| Rev3.2 | 2026-08-22 | Export `OpenESC-30x30-rev3.2`. Matched input network at the current-sense amplifier (R89/R90 1k, C40/C41 100n 50V, C42 1u) against the high-side common-mode feedthrough. |
-| Rev3.1 | 2026-08-14 | Export `30x30-Rev3.1` |
-| Rev3 | 2026-08-11 | Input clamp diodes D1-D3 removed, TVS diodes offer no protection when rail voltage is this close to the MOSFET Vds. |
-| Rev1 | 2026-06-05 | Tag `rev1`. |
-| V0.4 | 2026-05-29 | Combined export `V0.4-20x20-30x30`. |
-| V0.3 | 2026-05-06 | Export `V0.3`; combined `V0.3-20x20-30x30` on 2026-05-12. |
-| V0.2 | 2026-05-05 | Export `V0.2`. |
-| V0.1 | 2026-03-18 | First production export. |
-
-## By task
-
-- Render the board for the README: `$KPY <hardware-tooling>/hardware/kicad/render_board.py hardware/4in1.kicad_pcb --outdir images`, KiCad closed.
-- After a board change, list what is now stale (README renders, release, web board art and 3D, production pack): `python3 <hardware-tooling>/hardware/derived_check.py .`; outputs, their sources and the command that regenerates each are in `derived.json`.
+Per revision, with what changed: [releases](https://github.com/OpenDrone-hw/OpenESC-30x30/releases).
