@@ -66,9 +66,10 @@ bidirectional extended DShot instead. J1 pin 4 and the solder pad marked `X`
 
 ## Firmware
 
-AM32. The version it ships with, the bootloader and the file for an update:
-[opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json). Never flash a
-generic AT32 target. First flash with an ST-LINK:
+AM32. The version it ships with, the newest version tested, the bootloader and
+how to update: [README](README.md#firmware-and-first-power-up), the one place.
+opendrone.be reads that table (`npm run sync:specs` in OpenDrone-Web), so keep
+its row names. Never flash a generic AT32 target. First flash with an ST-LINK:
 [flash script of the OpenESC-20x20](https://github.com/OpenDrone-hw/OpenESC-20x20/blob/main/hardware/flash_openesc20.sh).
 
 ## Repo
